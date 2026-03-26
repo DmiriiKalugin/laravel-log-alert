@@ -1,0 +1,42 @@
+{
+    "name": "dmitrijkalugin/message-log",
+    "description": "Laravel log handler that sends log messages to various messengers (Telegram, Slack, Discord)",
+    "type": "library",
+    "keywords": ["laravel", "logging", "telegram", "slack", "discord", "messenger", "notifications"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Dmitrij Kalugin",
+            "email": "your-email@example.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "monolog/monolog": "^3.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "orchestra/testbench": "^8.0|^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MessageLog\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MessageLog\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MessageLog\\MessageLogServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
